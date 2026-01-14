@@ -1,0 +1,13 @@
+
+---
+
+## Technologies Used
+- Python  
+- scikit-learn  
+- Pandas, NumPy  
+- Matplotlib, Seaborn  
+
+---
+
+## Notes
+This project demonstrates the application of machine learning techniques to real-world manufacturing data, with a focus on engineering decision-making, model robustness, and process optimisation.
